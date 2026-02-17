@@ -1,0 +1,49 @@
+requirements.txt
+Put inside:
+
+makefile
+Copy code
+tensorflow==2.13.0
+opencv-python
+numpy
+mediapipe
+scikit-learn
+matplotlib
+pillow
+flask
+transformers
+torch
+pip install -r requirements.txt
+---------------------------------------------------------------------------------
+Project Folder Structure
+
+SmartFacePlus/
+│
+├── dataset/
+│     ├── train/
+│     └── test/
+│
+├── emojis/
+│
+├── emotion_model.h5
+│
+├── emotion_detector.py
+├── face_mesh.py
+├── train_emotion_model.py
+├── real_time_prediction.py
+├── emotion_gpt_feedback.py
+├── emotion_3d_gpt.py
+│
+└── ---------------------------------------------------------
+Library	Purpose
+tensorflow	       CNN emotion model
+opencv-python	   Webcam handling
+numpy	           Array processing
+mediapipe	       3D face mesh
+scikit-learn	   Class weights
+matplotlib	       Graph plotting (training)
+pillow	           Image handling
+flask	           Web backend
+transformers	   Free GPT model
+torch	           Required for transformers
+---------------------------------------------------
